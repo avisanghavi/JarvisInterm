@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "build": { "outputs": ["dist/**"] },
+    "dev": {},
+    "typecheck": {},
+    "lint": {},
+    "test": { "dependsOn": ["build"] },
+    "e2e": { "dependsOn": ["build"] }
+  }
+} 

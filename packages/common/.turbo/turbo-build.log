@@ -1,0 +1,5 @@
+
+
+> @jarvis/common@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/common
+> tsc -p tsconfig.json
+

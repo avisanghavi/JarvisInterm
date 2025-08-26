@@ -1,0 +1,10 @@
+{
+  "name": "@jarvis/tests",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'no build'",
+    "e2e": "playwright test"
+  },
+  "devDependencies": { "@playwright/test": "^1.46.0" }
+} 

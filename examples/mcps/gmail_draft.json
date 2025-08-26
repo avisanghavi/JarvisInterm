@@ -1,0 +1,21 @@
+{
+  "id": "mcp_local_gmail",
+  "platform": "gmail", 
+  "goal": "draft_email",
+  "slots": {
+    "to": "test@example.com",
+    "subject": "Test Email",
+    "body": "This is a test email from Jarvis"
+  },
+  "steps": [
+    { "action": "navigate", "target": "http://localhost:5179/gmail/compose.html" },
+    { "action": "click", "selector": { "prefer": "button:text('Compose')" } },
+    { "action": "type", "selector": { "prefer": "input[name=to]" }, "value": "test@example.com" },
+    { "action": "type", "selector": { "prefer": "input[name=subjectbox]" }, "value": "Test Email" },
+    { "action": "type", "selector": { "prefer": "div[aria-label='Message Body']" }, "value": "This is a test email from Jarvis" }
+  ],
+  "postconditions": [
+    { "type": "dom-contains", "query": "text='Compose'" }
+  ],
+  "risk_level": "low"
+} 

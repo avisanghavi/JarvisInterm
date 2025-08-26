@@ -1,0 +1,5 @@
+
+
+> @jarvis/adapter-hubspot@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/adapters/hubspot
+> tsc -p tsconfig.json
+

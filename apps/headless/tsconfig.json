@@ -1,0 +1,20 @@
+{
+  "extends": "../../config/tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@common/*": ["../../packages/common/src/*"],
+      "@orchestrator/*": ["../../packages/orchestrator/src/*"],
+      "@executor/*": ["../../packages/executor/src/*"],
+      "@protocol/*": ["../../packages/protocol/src/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../../packages/common" },
+    { "path": "../../packages/orchestrator" },
+    { "path": "../../packages/executor" },
+    { "path": "../../packages/protocol" }
+  ]
+} 

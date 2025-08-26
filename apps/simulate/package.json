@@ -1,0 +1,22 @@
+{
+  "name": "@jarvis/simulate",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:fixtures": "tsx src/server.ts",
+    "mutation-test": "tsx src/run-suite.ts",
+    "complete-flows": "tsx src/complete-flows.ts",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsx --watch src/index.ts"
+  },
+  "dependencies": {
+    "@jarvis/orchestrator": "workspace:*",
+    "@jarvis/executor": "workspace:*", 
+    "@jarvis/common": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+} 

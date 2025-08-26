@@ -1,0 +1,4 @@
+
+> @jarvis/adapter-gmail@0.1.0 typecheck /Users/avisanghavi/Desktop/jarvis/packages/adapters/gmail
+> tsc -p tsconfig.json --noEmit
+

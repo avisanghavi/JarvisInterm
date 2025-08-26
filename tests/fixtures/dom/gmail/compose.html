@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gmail - Compose</title>
+</head>
+<body>
+  <h1>Gmail Mock</h1>
+  <button id="compose-btn">Compose</button>
+  <div id="compose-area" style="display:none;">
+    <input name="to" placeholder="To" />
+    <input name="subjectbox" placeholder="Subject" />
+    <div aria-label="Message Body" contenteditable="true">Draft your message here...</div>
+    <button>Send</button>
+  </div>
+  
+  <script>
+    document.getElementById('compose-btn').onclick = () => {
+      document.getElementById('compose-area').style.display = 'block';
+      document.body.innerHTML += '<p>Compose</p>'; // For postcondition check
+    };
+  </script>
+</body>
+</html> 

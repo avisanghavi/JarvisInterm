@@ -1,0 +1,23 @@
+{
+  "name": "@jarvis/orchestrator",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./parse-intent": "./dist/parse-intent.js",
+    "./to-mcp": "./dist/to-mcp.js",
+    "./planner": "./dist/planner.js"
+  },
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@jarvis/llm": "workspace:*",
+    "@jarvis/protocol": "workspace:*",
+    "@jarvis/common": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint ."
+  }
+} 

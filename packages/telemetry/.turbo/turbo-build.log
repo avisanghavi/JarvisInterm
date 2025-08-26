@@ -1,0 +1,5 @@
+
+
+> @jarvis/telemetry@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/telemetry
+> tsc -p tsconfig.json
+

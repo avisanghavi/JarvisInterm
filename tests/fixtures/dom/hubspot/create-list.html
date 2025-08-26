@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HubSpot - Create List</title>
+</head>
+<body>
+  <h1>HubSpot Mock</h1>
+  <button id="create-list-btn" data-test="create-list">Create list</button>
+  <div id="list-form" style="display:none;">
+    <input placeholder="Filter by website clicks last 7 days" />
+    <button>Save</button>
+  </div>
+  
+  <script>
+    document.getElementById('create-list-btn').onclick = () => {
+      document.getElementById('list-form').style.display = 'block';
+      // Simulate navigation to lists page
+      setTimeout(() => {
+        window.history.pushState({}, '', '/lists/new-list-123');
+      }, 100);
+    };
+  </script>
+</body>
+</html> 

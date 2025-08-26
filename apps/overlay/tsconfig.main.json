@@ -1,0 +1,18 @@
+{
+  "extends": "../../config/tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist/main",
+    "baseUrl": ".",
+    "paths": {
+      "@jarvis/common": ["../../packages/common/dist/index"],
+      "@jarvis/orchestrator": ["../../packages/orchestrator/dist/index"],
+      "@jarvis/skill-graph": ["../../packages/skill-graph/dist/index"],
+      "@jarvis/executor": ["../../packages/executor/dist/index"],
+      "@jarvis/telemetry": ["../../packages/telemetry/dist/index"]
+    }
+  },
+  "include": [
+    "src/main/**/*",
+    "src/preload/**/*"
+  ]
+} 

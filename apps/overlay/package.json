@@ -1,0 +1,31 @@
+{
+  "name": "@jarvis/overlay",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/main/app.js",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"tsx src/main/app.ts\"",
+    "build": "vite build && tsc -p tsconfig.main.json",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.main.json --noEmit",
+    "start": "tsx src/main/app.ts"
+  },
+  "dependencies": {
+    "@electron/remote": "^2.1.3",
+    "@jarvis/common": "workspace:*",
+    "@jarvis/executor": "workspace:*",
+    "@jarvis/skill-graph": "workspace:*",
+    "active-win-url": "^1.0.1",
+    "electron": "^37.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "concurrently": "^9.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

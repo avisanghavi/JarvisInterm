@@ -1,0 +1,1 @@
+Task: Given desired action and DOM text, propose robust selector candidates (prefer role/name/text, avoid hash classes). 

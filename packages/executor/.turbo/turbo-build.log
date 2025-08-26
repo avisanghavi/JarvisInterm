@@ -1,0 +1,5 @@
+
+
+> @jarvis/executor@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/executor
+> tsc -p tsconfig.json
+

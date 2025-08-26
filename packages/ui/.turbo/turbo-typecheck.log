@@ -1,0 +1,4 @@
+
+> @jarvis/ui@0.1.0 typecheck /Users/avisanghavi/Desktop/jarvis/packages/ui
+> tsc -p tsconfig.json --noEmit
+

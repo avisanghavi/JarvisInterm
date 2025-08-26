@@ -1,0 +1,5 @@
+
+
+> @jarvis/skill-graph@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/skill-graph
+> tsc -p tsconfig.json
+

@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MCP",
+  "type": "object",
+  "required": ["id", "platform", "goal", "steps"],
+  "properties": {
+    "id": { "type": "string" },
+    "platform": { "type": "string" },
+    "goal": { "type": "string" },
+    "slots": { "type": "object", "additionalProperties": true },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action"],
+        "properties": {
+          "action": { "type": "string" },
+          "selector": {
+            "type": "object",
+            "properties": {
+              "prefer": { "type": "string" },
+              "fallback": { "type": "array", "items": { "type": "string" } }
+            },
+            "additionalProperties": false
+          },
+          "value": { "type": "string" },
+          "target": { "type": "string" }
+        }
+      }
+    },
+    "postconditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type"],
+        "properties": {
+          "type": { "type": "string" },
+          "query": { "type": "string" },
+          "value": { "type": "string" }
+        }
+      }
+    },
+    "risk_level": { "type": "string", "enum": ["low", "risky", "destructive"] }
+  },
+  "additionalProperties": false
+} 

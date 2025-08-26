@@ -1,0 +1,20 @@
+{
+  "name": "@jarvis/common",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./timing": "./dist/timing.js",
+    "./pino": "./dist/pino.js"
+  },
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "pino": "^9.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint ."
+  }
+} 

@@ -1,0 +1,5 @@
+
+
+> @jarvis/orchestrator@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/orchestrator
+> tsc -p tsconfig.json
+

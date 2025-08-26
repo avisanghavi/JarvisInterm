@@ -1,0 +1,132 @@
+{
+  "id": "mcp_hubspot_list_complete",
+  "platform": "hubspot",
+  "goal": "create_list",
+  "slots": {
+    "timeframe": "last_7_days",
+    "limit": 25,
+    "criteria": "website_visits",
+    "list_name": "Recent Website Visitors"
+  },
+  "steps": [
+    { 
+      "action": "navigate", 
+      "target": "https://app.hubspot.com/contacts/lists" 
+    },
+    { 
+      "action": "click", 
+      "selector": { 
+        "prefer": "button[data-test='create-list'], button:text('Create list')",
+        "fallback": [
+          "button:has-text('Create list')",
+          "[aria-label*='Create list']",
+          "button[class*='create'][class*='list']",
+          ".private-button:has-text('Create')"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "button:text('Contact-based'), input[value='CONTACT']",
+        "fallback": [
+          "[data-test='contact-list-option']",
+          "button:has-text('Contact')"
+        ]
+      }
+    },
+    { 
+      "action": "type", 
+      "selector": { 
+        "prefer": "input[placeholder*='list name'], input[aria-label*='List name']",
+        "fallback": [
+          "input[name='listName']",
+          ".private-form__control input[type='text']"
+        ]
+      },
+      "value": "Recent Website Visitors"
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "button:text('Add filter'), button[aria-label*='Add filter']",
+        "fallback": [
+          "[data-test='add-filter']",
+          ".filter-branch__add-button"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "button:text('Web analytics'), option:text('Web analytics')",
+        "fallback": [
+          "[data-test='web-analytics-filter']"
+        ]
+      }
+    },
+    {
+      "action": "click", 
+      "selector": {
+        "prefer": "option:text('Number of page views'), button:text('Number of page views')",
+        "fallback": [
+          "[value='hs_analytics_num_page_views']"
+        ]
+      }
+    },
+    {
+      "action": "type",
+      "selector": {
+        "prefer": "input[type='number'], input[aria-label*='value']",
+        "fallback": [
+          ".private-form__control input[type='text']"
+        ]
+      },
+      "value": "1"
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "select[aria-label*='time'], button:text('in the last')",
+        "fallback": [
+          "[data-test='time-period-selector']"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "option:text('7 days'), button:text('7 days')",
+        "fallback": [
+          "[value='7']"
+        ]
+      }
+    },
+    { 
+      "action": "click", 
+      "selector": { 
+        "prefer": "button:text('Save list'), button[aria-label*='Save list']",
+        "fallback": [
+          "button[type='submit']:text('Save')",
+          "[data-test='save-list']",
+          ".private-button--primary:has-text('Save')"
+        ]
+      }
+    }
+  ],
+  "postconditions": [
+    { 
+      "type": "url-contains", 
+      "value": "/lists/" 
+    },
+    {
+      "type": "dom-contains",
+      "query": "text='Recent Website Visitors'"
+    },
+    {
+      "type": "dom-contains", 
+      "query": "text='List saved' || text='successfully created'"
+    }
+  ],
+  "risk_level": "low"
+} 

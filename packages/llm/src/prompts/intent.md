@@ -1,0 +1,1 @@
+Task: Parse user NL into {platform, goal, slots}. Keep it minimal and strictly valid JSON. 

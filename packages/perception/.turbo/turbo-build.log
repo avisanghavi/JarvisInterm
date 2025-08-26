@@ -1,0 +1,5 @@
+
+
+> @jarvis/perception@0.1.0 build /Users/avisanghavi/Desktop/jarvis/packages/perception
+> tsc -p tsconfig.json
+

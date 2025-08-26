@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'pnpm'
+        
+    - name: Install pnpm
+      uses: pnpm/action-setup@v4
+      with:
+        version: 9
+        
+    - name: Install dependencies
+      run: pnpm install
+      
+    - name: Install Playwright browsers
+      run: pnpm dlx playwright install --with-deps
+      
+    - name: Type check
+      run: pnpm -w run typecheck
+      
+    - name: Lint
+      run: pnpm -w run lint
+      
+    - name: Build
+      run: pnpm -w run build
+      
+    - name: Run unit tests
+      run: pnpm -w run test
+      
+    - name: Mutation testing (Selector Resilience Gate)
+      run: pnpm -w --filter @jarvis/simulate run mutation-test
+      env:
+        MIN_RECOVERY_RATE: 80
+        
+    - name: E2E tests
+      run: pnpm -w run e2e
+      
+    - name: Upload test artifacts
+      uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: test-reports
+        path: |
+          var/runs/
+          playwright-report/
+          test-results/ 

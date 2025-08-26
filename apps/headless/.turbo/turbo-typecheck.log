@@ -1,0 +1,4 @@
+
+> @jarvis/headless@0.1.0 typecheck /Users/avisanghavi/Desktop/jarvis/apps/headless
+> tsc --noEmit
+

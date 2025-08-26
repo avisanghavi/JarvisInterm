@@ -1,0 +1,20 @@
+{
+  "name": "@jarvis/headless",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "start": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@jarvis/orchestrator": "workspace:*",
+    "@jarvis/executor": "workspace:*",
+    "@jarvis/common": "workspace:*",
+    "@jarvis/protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+} 

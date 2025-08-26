@@ -1,0 +1,21 @@
+{
+  "name": "@jarvis/skill-graph",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./hooks": "./dist/hooks.js",
+    "./graph": "./dist/graph.js"
+  },
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@jarvis/common": "workspace:*",
+    "better-sqlite3": "^12.2.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint ."
+  }
+} 

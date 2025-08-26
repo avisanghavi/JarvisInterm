@@ -1,0 +1,78 @@
+{
+  "id": "mcp_gmail_draft_complete",
+  "platform": "gmail",
+  "goal": "draft_email",
+  "slots": {
+    "to": "test@example.com",
+    "subject": "Meeting Follow-up",
+    "body": "Hi there,\n\nThanks for the great meeting today. As discussed, I'll send over the project proposal by Friday.\n\nBest regards,\nJarvis"
+  },
+  "steps": [
+    { 
+      "action": "navigate", 
+      "target": "https://mail.google.com" 
+    },
+    { 
+      "action": "click", 
+      "selector": { 
+        "prefer": "div[role='button'][aria-label*='Compose']",
+        "fallback": [
+          "button:text('Compose')",
+          "[data-tooltip='Compose']",
+          ".T-I.T-I-KE.L3"
+        ]
+      }
+    },
+    { 
+      "action": "type", 
+      "selector": { 
+        "prefer": "input[name='to'], textarea[name='to'], [aria-label*='To']",
+        "fallback": [
+          "input[aria-label*='Recipients']",
+          ".agP .aYF",
+          "[peoplekit-id='BbVjBd']"
+        ]
+      },
+      "value": "test@example.com"
+    },
+    { 
+      "action": "type", 
+      "selector": { 
+        "prefer": "input[name='subjectbox'], input[aria-label*='Subject']",
+        "fallback": [
+          "input[name='subject']",
+          ".aoT",
+          "[aria-label='Subject']"
+        ]
+      },
+      "value": "Meeting Follow-up"
+    },
+    { 
+      "action": "type", 
+      "selector": { 
+        "prefer": "div[aria-label*='Message body'], div[contenteditable='true'][aria-label*='Message']",
+        "fallback": [
+          "[role='textbox'][aria-label*='Message']",
+          ".Am.Al.editable",
+          "div[contenteditable='true'].editable"
+        ]
+      },
+      "value": "Hi there,\n\nThanks for the great meeting today. As discussed, I'll send over the project proposal by Friday.\n\nBest regards,\nJarvis"
+    }
+  ],
+  "postconditions": [
+    { 
+      "type": "dom-contains", 
+      "query": "text='test@example.com'" 
+    },
+    { 
+      "type": "dom-contains", 
+      "query": "text='Meeting Follow-up'" 
+    },
+    {
+      "type": "dom-contains",
+      "query": "text='Draft saved'"
+    }
+  ],
+  "risk_level": "low"
+} 

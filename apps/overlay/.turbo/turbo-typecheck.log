@@ -1,0 +1,5 @@
+
+> @jarvis/overlay@0.1.0 typecheck /Users/avisanghavi/Desktop/jarvis/apps/overlay
+> tsc --noEmit && tsc -p tsconfig.main.json --noEmit
+
+ ELIFECYCLE  Command failed.

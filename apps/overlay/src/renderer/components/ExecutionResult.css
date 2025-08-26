@@ -1,0 +1,268 @@
+.execution-result-empty {
+  background: white;
+  border-radius: 12px;
+  border: 2px dashed #d1d5db;
+  padding: 40px 20px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.empty-state .empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #374151;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.execution-result-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.result-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-indicator {
+  font-size: 20px;
+}
+
+.status-indicator.success {
+  color: #10b981;
+}
+
+.status-indicator.failed {
+  color: #ef4444;
+}
+
+.result-info .result-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.result-info .result-meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.result-meta code {
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+}
+
+.clear-button {
+  background: #f3f4f6;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clear-button:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.result-content {
+  padding: 20px;
+}
+
+.result-section {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.result-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.result-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.intent-details > div,
+.mcp-details > div,
+.error-details > div {
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.intent-details > div:last-child,
+.mcp-details > div:last-child,
+.error-details > div:last-child {
+  margin-bottom: 0;
+}
+
+.corrections-applied {
+  color: #059669 !important;
+  font-weight: 500;
+}
+
+.mcp-steps {
+  margin-top: 12px;
+}
+
+.mcp-steps summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: #6b7280;
+  padding: 8px 0;
+}
+
+.steps-list {
+  margin-top: 12px;
+  border: 1px solid #f3f4f6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.step-item {
+  display: flex;
+  padding: 12px;
+  border-bottom: 1px solid #f3f4f6;
+  background: #fafbfc;
+}
+
+.step-item:last-child {
+  border-bottom: none;
+}
+
+.step-index {
+  background: #6366f1;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.step-details > div {
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.step-details > div:last-child {
+  margin-bottom: 0;
+}
+
+.step-details code {
+  background: #e5e7eb;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 11px;
+}
+
+.performance-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.metric {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.metric.total {
+  background: #fef3c7;
+}
+
+.metric-label {
+  display: block;
+  font-size: 11px;
+  color: #6b7280;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.metric-value {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.metric-value.good {
+  color: #059669;
+}
+
+.metric-value.slow {
+  color: #dc2626;
+}
+
+.performance-status {
+  text-align: center;
+  font-size: 12px;
+}
+
+.budget-ok {
+  color: #059669;
+  font-weight: 500;
+}
+
+.budget-exceeded {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.result-section.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.result-section.error h4 {
+  color: #dc2626;
+}
+
+.error-details code {
+  background: #fee2e2;
+  color: #991b1b;
+} 

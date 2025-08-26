@@ -1,0 +1,10 @@
+node_modules
+dist
+out
+.vscode
+.DS_Store
+.env*
+var/runs
+var/cache
+playwright-report
+test-results 

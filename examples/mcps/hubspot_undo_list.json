@@ -1,0 +1,77 @@
+{
+  "id": "mcp_hubspot_undo_list",
+  "platform": "hubspot", 
+  "goal": "delete_list",
+  "slots": {
+    "list_name": "Recent Website Visitors",
+    "confirm_empty": true,
+    "safety_check": true
+  },
+  "steps": [
+    {
+      "action": "navigate",
+      "target": "https://app.hubspot.com/contacts/lists"
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "a:has-text('Recent Website Visitors'), tr:has-text('Recent Website Visitors')",
+        "fallback": [
+          "[data-test='list-row']:has-text('Recent Website Visitors')",
+          "td:text('Recent Website Visitors')"
+        ]
+      }
+    },
+    {
+      "action": "click", 
+      "selector": {
+        "prefer": "button[aria-label*='Actions'], button:text('Actions')",
+        "fallback": [
+          "[data-test='list-actions']",
+          ".private-dropdown__toggle:has-text('Actions')"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "button:text('Delete'), option:text('Delete list')",
+        "fallback": [
+          "[data-test='delete-list']",
+          ".private-dropdown__item:has-text('Delete')"
+        ]
+      }
+    },
+    {
+      "action": "type",
+      "selector": {
+        "prefer": "input[placeholder*='DELETE'], input[aria-label*='confirm']",
+        "fallback": [
+          "input[type='text'][required]"
+        ]
+      },
+      "value": "DELETE"
+    },
+    {
+      "action": "click",
+      "selector": {
+        "prefer": "button[aria-label*='Delete list']:not([disabled]), button:text('Delete list'):not([disabled])",
+        "fallback": [
+          "button[type='submit']:has-text('Delete')",
+          ".private-button--destructive:not([disabled])"
+        ]
+      }
+    }
+  ],
+  "postconditions": [
+    {
+      "type": "dom-contains",
+      "query": "text='deleted' || text='removed'"
+    },
+    {
+      "type": "dom-not-contains",
+      "query": "text='Recent Website Visitors'"
+    }
+  ],
+  "risk_level": "destructive"
+} 

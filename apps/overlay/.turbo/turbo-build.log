@@ -1,0 +1,130 @@
+
+
+> @jarvis/overlay@0.1.0 build /Users/avisanghavi/Desktop/jarvis/apps/overlay
+> vite build && tsc -p tsconfig.main.json
+
+[36mvite v7.1.2 [32mbuilding for production...[36m[39m
+[2K[1Gtransforming (1) [2mmain.tsx[22m[2K[1Gtransforming (26) [2m../../../../node_modules/.pnpm/react-dom@19.1.1_react@19.1.1/node_modules/react-dom/i[2K[1G[32m✓[39m 35 modules transformed.
+[2K[1Grendering chunks (1)...[2K[1G[2K[1Gcomputing gzip size (0)...[2K[1Gcomputing gzip size (1)...[2K[1Gcomputing gzip size (2)...[2K[1Gcomputing gzip size (3)...[2K[1G[2m../../dist/renderer/[22m[32mindex.html                 [39m[1m[2m  0.38 kB[22m[1m[22m[2m │ gzip:  0.27 kB[22m
+[2m../../dist/renderer/[22m[2massets/[22m[35mindex-C1u-t4Mt.css  [39m[1m[2m  9.39 kB[22m[1m[22m[2m │ gzip:  2.38 kB[22m
+[2m../../dist/renderer/[22m[2massets/[22m[36mindex-BFtuRX0J.js   [39m[1m[2m199.19 kB[22m[1m[22m[2m │ gzip: 62.11 kB[22m
+[32m✓ built in 488ms[39m
+[96msrc/main/app.ts[0m:[93m4[0m:[93m38[0m - [91merror[0m[90m TS2307: [0mCannot find module '@skill-graph/graph' or its corresponding type declarations.
+
+[7m4[0m import { upsertSelectorRepair } from '@skill-graph/graph';
+[7m [0m [91m                                     ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/app.ts[0m:[93m5[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@executor/run-mcp' or its corresponding type declarations.
+
+[7m5[0m import { runMCP } from '@executor/run-mcp';
+[7m [0m [91m                       ~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/app.ts[0m:[93m6[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@common/pino' or its corresponding type declarations.
+
+[7m6[0m import { logger } from '@common/pino';
+[7m [0m [91m                       ~~~~~~~~~~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m2[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/common' or its corresponding type declarations.
+
+[7m2[0m import { logger } from '@jarvis/common';
+[7m [0m [91m                       ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m3[0m:[93m26[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/common' or its corresponding type declarations.
+
+[7m3[0m import type { MCP } from '@jarvis/common';
+[7m [0m [91m                         ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m149[0m:[93m34[0m - [91merror[0m[90m TS7006: [0mParameter 'step' implicitly has an 'any' type.
+
+[7m149[0m     const steps = mcp.steps.map((step, index) => {
+[7m   [0m [91m                                 ~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m149[0m:[93m40[0m - [91merror[0m[90m TS7006: [0mParameter 'index' implicitly has an 'any' type.
+
+[7m149[0m     const steps = mcp.steps.map((step, index) => {
+[7m   [0m [91m                                       ~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m224[0m:[93m44[0m - [91merror[0m[90m TS7006: [0mParameter 'pc' implicitly has an 'any' type.
+
+[7m224[0m     const checks = mcp.postconditions.map((pc, index) => {
+[7m   [0m [91m                                           ~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m224[0m:[93m48[0m - [91merror[0m[90m TS7006: [0mParameter 'index' implicitly has an 'any' type.
+
+[7m224[0m     const checks = mcp.postconditions.map((pc, index) => {
+[7m   [0m [91m                                               ~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m254[0m:[93m54[0m - [91merror[0m[90m TS2304: [0mCannot find name 'BrowserContext'.
+
+[7m254[0m   private async getContextFromWindowTitle(): Promise<BrowserContext> {
+[7m   [0m [91m                                                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/main/browser-injector.ts[0m:[93m280[0m:[93m24[0m - [91merror[0m[90m TS2304: [0mCannot find name 'BrowserContext'.
+
+[7m280[0m           let browser: BrowserContext['browser'] = 'unknown';
+[7m   [0m [91m                       ~~~~~~~~~~~~~~[0m
+
+[96msrc/main/context-detector.ts[0m:[93m3[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/common' or its corresponding type declarations.
+
+[7m3[0m import { logger } from '@jarvis/common';
+[7m [0m [91m                       ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m3[0m:[93m29[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/orchestrator' or its corresponding type declarations.
+
+[7m3[0m import { parseIntent } from "@jarvis/orchestrator";
+[7m [0m [91m                            ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m4[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/orchestrator' or its corresponding type declarations.
+
+[7m4[0m import { toMCP } from "@jarvis/orchestrator";
+[7m [0m [91m                      ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m5[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/orchestrator' or its corresponding type declarations.
+
+[7m5[0m import { plan } from "@jarvis/orchestrator";
+[7m [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m6[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/skill-graph' or its corresponding type declarations.
+
+[7m6[0m import { applyRepairsToMCP } from "@jarvis/skill-graph";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m7[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/executor' or its corresponding type declarations.
+
+[7m7[0m import { runMCP } from "@jarvis/executor";
+[7m [0m [91m                       ~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m8[0m:[93m27[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/skill-graph' or its corresponding type declarations.
+
+[7m8[0m import { recordRun } from "@jarvis/skill-graph";
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m9[0m:[93m51[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/common' or its corresponding type declarations.
+
+[7m9[0m import { recordTiming, getPerformanceStats } from "@jarvis/common";
+[7m [0m [91m                                                  ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m10[0m:[93m63[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/telemetry' or its corresponding type declarations.
+
+[7m10[0m import { exportMetricsReport, recordPerformanceMetrics } from "@jarvis/telemetry";
+[7m  [0m [91m                                                              ~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m11[0m:[93m24[0m - [91merror[0m[90m TS2307: [0mCannot find module '@jarvis/common' or its corresponding type declarations.
+
+[7m11[0m import { logger } from "@jarvis/common";
+[7m  [0m [91m                       ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/main/ipc.ts[0m:[93m13[0m:[93m52[0m - [91merror[0m[90m TS2307: [0mCannot find module '@common/types' or its corresponding type declarations.
+
+[7m13[0m import type { MCP, ParsedIntent, ExecResult } from "@common/types";
+[7m  [0m [91m                                                   ~~~~~~~~~~~~~~~[0m
+
+
+Found 22 errors in 4 files.
+
+Errors  Files
+     3  src/main/app.ts[90m:4[0m
+     8  src/main/browser-injector.ts[90m:2[0m
+     1  src/main/context-detector.ts[90m:3[0m
+    10  src/main/ipc.ts[90m:3[0m
+[41m[30m ELIFECYCLE [39m[49m [31mCommand failed with exit code 2.[39m

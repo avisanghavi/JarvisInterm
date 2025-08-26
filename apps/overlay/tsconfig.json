@@ -1,0 +1,18 @@
+{
+  "extends": "../../config/tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist/renderer",
+    "baseUrl": ".",
+    "paths": {
+      "@common/*": ["../../packages/common/src/*"],
+      "@skill-graph/*": ["../../packages/skill-graph/src/*"],
+      "@executor/*": ["../../packages/executor/src/*"]
+    }
+  },
+  "include": ["src/renderer/**/*"],
+  "references": [
+    { "path": "../../packages/common" },
+    { "path": "../../packages/skill-graph" },
+    { "path": "../../packages/executor" }
+  ]
+} 

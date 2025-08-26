@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": false,
+    "baseUrl": ".",
+    "paths": {
+      "@common/*": ["packages/common/src/*"],
+      "@protocol/*": ["packages/protocol/src/*"],
+      "@llm/*": ["packages/llm/src/*"],
+      "@orchestrator/*": ["packages/orchestrator/src/*"],
+      "@executor/*": ["packages/executor/src/*"],
+      "@perception/*": ["packages/perception/src/*"],
+      "@repair/*": ["packages/repair-engine/src/*"],
+      "@graph/*": ["packages/skill-graph/src/*"],
+      "@security/*": ["packages/security/src/*"],
+      "@telemetry/*": ["packages/telemetry/src/*"],
+      "@ui/*": ["packages/ui/src/*"]
+    }
+  },
+  "references": []
+} 

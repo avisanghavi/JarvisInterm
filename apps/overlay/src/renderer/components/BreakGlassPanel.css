@@ -1,0 +1,226 @@
+.break-glass-minimized {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999999;
+}
+
+.status-indicator {
+  background: #1f2937;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-family: system-ui;
+  font-size: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.break-glass-panel {
+  width: 380px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  font-family: system-ui;
+  border: 1px solid #e5e7eb;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+  color: white;
+  border-radius: 12px 12px 0 0;
+}
+
+.panel-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.failure-context {
+  padding: 16px 20px;
+  background: #fef2f2;
+  border-bottom: 1px solid #fecaca;
+}
+
+.failure-context > div {
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.failure-context > div:last-child {
+  margin-bottom: 0;
+}
+
+.failure-context code {
+  background: #fee2e2;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 12px;
+}
+
+.correction-workflow {
+  padding: 20px;
+}
+
+.step {
+  margin-bottom: 16px;
+}
+
+.pick-element-btn {
+  width: 100%;
+  padding: 12px 16px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pick-element-btn:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.pick-element-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.pick-element-btn.picking {
+  background: #f59e0b;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.selected-element {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.selected-element h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+.selector-info > div {
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.selector-info code {
+  background: #e5e7eb;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 11px;
+}
+
+.test-btn {
+  width: 100%;
+  padding: 10px 16px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.test-btn:hover:not(:disabled) {
+  background: #059669;
+}
+
+.test-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.test-result {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.test-result.success {
+  background: #d1fae5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.test-result.error {
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.commit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.commit-btn {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.commit-btn.local {
+  background: #6366f1;
+  color: white;
+}
+
+.commit-btn.local:hover:not(:disabled) {
+  background: #4f46e5;
+}
+
+.commit-btn.global {
+  background: #8b5cf6;
+  color: white;
+}
+
+.commit-btn.global:hover:not(:disabled) {
+  background: #7c3aed;
+}
+
+.commit-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+} 
